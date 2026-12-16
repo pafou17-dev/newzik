@@ -1,27 +1,27 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Music Actu</title>
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3f8">
+  <title>À propos — Newzik</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-
-<header>
-    <h1>Music Actu</h1>
-    <p>Toute l'actualité de la musique</p>
-</header>
-
-<nav>
-    <a href="index.html"> acceuil</a>
-</nav>
-
-<main>
-
+<body class="about">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <!-- Menu -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Newzik, accueil">Newzik</a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="page1.html" aria-current="page">À propos</a>
+      </nav>
+    </div>
+  </header>
+  <!-- Le projet, l'équipe et le planning -->
+  <main class="about-main section-inner" id="contenu">
+    <h1>À propos</h1>
 <section>
     <h2>Présentation du projet</h2>
 
@@ -84,7 +84,8 @@
 <section>
     <h2>Notre équipe</h2>
 
-    <table>
+    <div class="table-scroll" role="region" aria-label="Notre équipe" tabindex="0">
+<table>
         <thead>
             <tr>
                 <th>Nom</th>
@@ -170,6 +171,7 @@
             </tr>
         </tbody>
     </table>
+</div>
 </section>
 
 <section>
@@ -177,7 +179,8 @@
 
     <p>Voici le planning prévisionnel de création du site New Zik, du 30 novembre 2026 au 8 janvier 2027.</p>
 
-    <table>
+    <div class="table-scroll" role="region" aria-label="Planning du projet" tabindex="0">
+<table>
         <thead>
             <tr>
                 <th>N°</th>
@@ -393,11 +396,12 @@
 
         </tbody>
     </table>
+</div>
 </section>
-
-</main>
-
-<footer></footer>
-
+  </main>
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <a href="page1.html">À propos</a>
+  </footer>
 </body>
 </html>

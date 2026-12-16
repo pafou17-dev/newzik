@@ -1,63 +1,68 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Music Actu</title>
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3f8">
+  <title>Newzik — Choisis ton style</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-
-<header>
-    <h1>Music Actu</h1>
-    <p>Toute l'actualité de la musique</p>
-</header>
-
-<nav>
-    <a href="page1.html">à propo</a>
-</nav>
-
-<main>
-
-    <section>
-        <h2>Dernières actualités</h2>
-
-        <article>
-            <h3>Actualité musicale n°1</h3>
-            <p>Découvrez les dernières nouvelles du monde de la musique.</p>
-        </article>
-
-        <article>
-            <h3>Actualité musicale n°2</h3>
-            <p>Les artistes font parler d'eux avec leurs nouveaux projets.</p>
-        </article>
-    </section>
-
-    <section>
-        <h2>Dernières sorties musicales</h2>
-
-        <article>
-            <h3>Nouvel album</h3>
-            <p>Présentation des derniers albums sortis.</p>
-        </article>
-
-        <article>
-            <h3>Nouveaux singles</h3>
-            <p>Les nouveaux morceaux à découvrir.</p>
-        </article>
-    </section>
-
-    <section>
-        <h2>Artistes à suivre</h2>
-        <p>Retrouvez ici les artistes du moment.</p>
-    </section>
-
-</main>
-
-<footer></footer>
-
+<body class="home">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <!-- En-tête -->
+  <header class="home-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Newzik, accueil">Newzik</a>
+      <a class="nav-link" href="page1.html">À propos</a>
+    </div>
+  </header>
+  <!-- Choix du style -->
+  <main class="home-main" id="contenu">
+    <h1>Choisis ton style</h1>
+    <nav aria-label="Styles de musique">
+      <ul class="genre-grid" role="list">
+        <li>
+          <a href="./pop.html">
+            <img src="images/pop.png" alt="" class="image-tournee">
+            <span>Pop</span>
+          </a>
+        </li>
+        <li>
+          <a href="./jazz.html">
+            <img src="images/jazz.png" alt="">
+            <span>Jazz</span>
+          </a>
+        </li>
+        <li>
+          <a href="./rock.html">
+            <img src="images/rock.png" alt="">
+            <span>Rock</span>
+          </a>
+        </li>
+        <li>
+          <a href="./rap.html">
+            <img src="images/rap.png" alt="">
+            <span>Rap</span>
+          </a>
+        </li>
+        <li>
+          <a href="./electro.html">
+            <img src="images/electro.png" alt="" class="image-tournee">
+            <span>Électro</span>
+          </a>
+        </li>
+        <li>
+          <a href="./classique.html">
+            <img src="images/classique.png" alt="">
+            <span>Classique</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </main>
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <a href="page1.html">À propos</a>
+  </footer>
 </body>
 </html>
